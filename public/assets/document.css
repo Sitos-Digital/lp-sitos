@@ -1,0 +1,214 @@
+.document-hero {
+  padding: 142px 0 4.5rem;
+  background:
+    radial-gradient(50% 85% at 90% 20%, rgba(0, 202, 225, 0.15), transparent 64%),
+    radial-gradient(46% 70% at 0% 100%, rgba(11, 107, 79, 0.52), transparent 68%),
+    #061713;
+  color: var(--white);
+}
+
+.document-hero h1 {
+  max-width: 14ch;
+  font-size: clamp(2.8rem, 6vw, 5.2rem);
+  font-weight: 800;
+  letter-spacing: -0.065em;
+  line-height: 0.94;
+}
+
+.document-hero p:not(.eyebrow) {
+  max-width: 57ch;
+  margin-top: 1.25rem;
+  color: #bdd5cc;
+  font-size: 1.03rem;
+  line-height: 1.7;
+}
+
+.document-updated {
+  display: inline-flex;
+  margin-top: 1.5rem;
+  padding: 0.38rem 0.65rem;
+  border: 1px solid rgba(131, 243, 181, 0.22);
+  border-radius: 999px;
+  background: rgba(131, 243, 181, 0.07);
+  color: var(--mint-strong);
+  font-family: var(--font-mono);
+  font-size: 0.64rem;
+  letter-spacing: 0.04em;
+}
+
+.document-content {
+  padding: clamp(3.5rem, 7vw, 6rem) 0;
+  background: var(--paper);
+}
+
+.document-shell {
+  display: grid;
+  grid-template-columns: minmax(0, 760px) minmax(200px, 1fr);
+  gap: clamp(2.5rem, 7vw, 6rem);
+  align-items: start;
+}
+
+.document-prose {
+  min-width: 0;
+}
+
+.document-prose h2 {
+  margin-top: 2.4rem;
+  font-size: clamp(1.35rem, 2.1vw, 1.7rem);
+  font-weight: 750;
+  letter-spacing: -0.035em;
+  line-height: 1.15;
+}
+
+.document-prose h2:first-child {
+  margin-top: 0;
+}
+
+.document-prose p,
+.document-prose li {
+  color: var(--muted);
+  font-size: 0.97rem;
+  line-height: 1.75;
+}
+
+.document-prose p {
+  margin-top: 0.85rem;
+}
+
+.document-prose ul {
+  display: grid;
+  gap: 0.65rem;
+  margin-top: 0.9rem;
+  padding-left: 1.2rem;
+  list-style: disc;
+}
+
+.document-prose strong {
+  color: var(--text);
+  font-weight: 700;
+}
+
+.document-prose a {
+  color: var(--forest);
+  font-weight: 650;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.document-aside {
+  position: sticky;
+  top: 108px;
+  padding: 1.3rem;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  background: var(--paper-2);
+}
+
+.document-aside h2 {
+  font-size: 1rem;
+  font-weight: 720;
+  letter-spacing: -0.02em;
+}
+
+.document-aside p {
+  margin-top: 0.55rem;
+  color: var(--muted);
+  font-size: 0.84rem;
+  line-height: 1.62;
+}
+
+.document-aside a {
+  display: block;
+  margin-top: 0.75rem;
+  color: var(--forest);
+  font-size: 0.85rem;
+  font-weight: 650;
+  overflow-wrap: anywhere;
+}
+
+.document-aside a:hover {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.document-highlight {
+  margin-top: 1.2rem;
+  padding: 1rem 1.1rem;
+  border-left: 3px solid var(--forest);
+  border-radius: 0 12px 12px 0;
+  background: var(--mint-soft);
+}
+
+.document-highlight p {
+  margin-top: 0;
+  color: #245643;
+  font-size: 0.9rem;
+}
+
+/* 404 */
+.not-found {
+  display: grid;
+  min-height: 100vh;
+  padding: 120px 0 60px;
+  place-items: center;
+  background:
+    radial-gradient(58% 80% at 80% 25%, rgba(0, 202, 225, 0.16), transparent 64%),
+    radial-gradient(46% 65% at 10% 90%, rgba(11, 107, 79, 0.6), transparent 68%),
+    #061713;
+  color: var(--white);
+  text-align: center;
+}
+
+.not-found .container {
+  max-width: 680px;
+}
+
+.not-found .brand {
+  justify-content: center;
+  margin-bottom: 2.5rem;
+}
+
+.not-found-code {
+  color: var(--mint-strong);
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+}
+
+.not-found h1 {
+  margin-top: 1rem;
+  font-size: clamp(3.4rem, 9vw, 6.5rem);
+  font-weight: 800;
+  letter-spacing: -0.07em;
+  line-height: 0.92;
+}
+
+.not-found p {
+  max-width: 46ch;
+  margin: 1.3rem auto 0;
+  color: #bdd5cc;
+  font-size: 1.02rem;
+  line-height: 1.7;
+}
+
+.not-found .button {
+  margin-top: 2rem;
+}
+
+@media (max-width: 860px) {
+  .document-shell {
+    grid-template-columns: 1fr;
+  }
+
+  .document-aside {
+    position: static;
+    order: -1;
+  }
+}
+
+@media (max-width: 640px) {
+  .document-hero {
+    padding: 112px 0 3.2rem;
+  }
+}

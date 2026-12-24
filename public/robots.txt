@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /metricas
+Disallow: /api/
+
+Sitemap: https://www.sitos.digital/sitemap.xml

@@ -1,0 +1,50 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="g1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(984 184) rotate(131) scale(470 520)">
+      <stop stop-color="#00CAE1" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#00CAE1" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="g2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(228 560) rotate(-38) scale(520 420)">
+      <stop stop-color="#0B6B4F" stop-opacity="0.86"/>
+      <stop offset="1" stop-color="#0B6B4F" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="64" height="64" patternUnits="userSpaceOnUse">
+      <path d="M64 0H0V64" stroke="white" stroke-opacity="0.05"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="630" fill="#061713"/>
+  <rect width="1200" height="630" fill="url(#g1)"/>
+  <rect width="1200" height="630" fill="url(#g2)"/>
+  <rect width="1200" height="630" fill="url(#grid)"/>
+  <g transform="translate(72 60)">
+    <rect x="0" y="0" width="36" height="37" rx="8" fill="#F4FFF8" fill-opacity="0.1"/>
+    <path d="M8 28.8V10.2C8 8.985 8.985 8 10.2 8H25.8C27.015 8 28 8.985 28 10.2V28.8" stroke="#F4FFF8" stroke-width="2.4" stroke-linecap="round"/>
+    <path d="M9 29.5H27" stroke="#78F1B2" stroke-width="2.6" stroke-linecap="round"/>
+    <path d="M10 21.5H14.3L21.3 14.8H18.4V12.2H25.2V19.1H22.6V16.5L15.2 23.8H10V21.5Z" fill="#78F1B2"/>
+    <text x="50" y="28" fill="#F4FFF8" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="28" font-weight="750" letter-spacing="-1.2">Sitos</text>
+  </g>
+  <text x="72" y="272" fill="#78F1B2" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="3">ESTRATÉGIA · DESIGN · ENGENHARIA</text>
+  <text x="72" y="354" fill="#F4FFF8" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="70" font-weight="780" letter-spacing="-3.5">Software sob medida</text>
+  <text x="72" y="428" fill="#F4FFF8" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="70" font-weight="780" letter-spacing="-3.5">para uma operação</text>
+  <text x="72" y="502" fill="#78F1B2" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="70" font-weight="780" letter-spacing="-3.5">que não para.</text>
+  <rect x="72" y="552" width="406" height="1" fill="white" fill-opacity="0.14"/>
+  <text x="72" y="582" fill="#B7D0C6" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" letter-spacing="0.5">Sites · E-commerce · Plataformas · Automação · Métricas</text>
+  <g opacity="0.9">
+    <rect x="868" y="152" width="260" height="326" rx="24" fill="#0B2B22" stroke="#B9F8D4" stroke-opacity="0.2"/>
+    <rect x="892" y="178" width="212" height="52" rx="14" fill="#F4FFF8" fill-opacity="0.06"/>
+    <circle cx="914" cy="204" r="7" fill="#78F1B2"/>
+    <rect x="932" y="195" width="92" height="8" rx="4" fill="#F4FFF8" fill-opacity="0.76"/>
+    <rect x="932" y="211" width="56" height="6" rx="3" fill="#F4FFF8" fill-opacity="0.34"/>
+    <rect x="892" y="244" width="212" height="72" rx="16" fill="#78F1B2" fill-opacity="0.12" stroke="#78F1B2" stroke-opacity="0.35"/>
+    <rect x="910" y="262" width="58" height="8" rx="4" fill="#78F1B2"/>
+    <rect x="910" y="280" width="116" height="6" rx="3" fill="#F4FFF8" fill-opacity="0.42"/>
+    <rect x="910" y="294" width="84" height="6" rx="3" fill="#F4FFF8" fill-opacity="0.24"/>
+    <rect x="892" y="330" width="100" height="106" rx="16" fill="#F4FFF8" fill-opacity="0.05"/>
+    <rect x="1004" y="330" width="100" height="106" rx="16" fill="#F4FFF8" fill-opacity="0.05"/>
+    <path d="M910 404L928 378L946 392L972 350" stroke="#78F1B2" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="1022" cy="380" r="15" fill="#00CAE1" fill-opacity="0.2" stroke="#00CAE1" stroke-width="3"/>
+    <circle cx="1022" cy="380" r="4" fill="#00CAE1"/>
+    <rect x="1032" y="402" width="52" height="7" rx="3.5" fill="#F4FFF8" fill-opacity="0.5"/>
+    <rect x="1032" y="416" width="34" height="6" rx="3" fill="#F4FFF8" fill-opacity="0.28"/>
+  </g>
+</svg>

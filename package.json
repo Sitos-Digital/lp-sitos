@@ -1,0 +1,16 @@
+{
+  "name": "lp-sitos",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Landing page moderna da Sitos com captura de leads e métricas first-party.",
+  "scripts": {
+    "dev": "node --env-file-if-exists=.env server.mjs",
+    "start": "node --env-file-if-exists=.env server.mjs",
+    "test": "node --test test/*.test.mjs",
+    "metrics:export": "node scripts/export-metrics.mjs"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}
